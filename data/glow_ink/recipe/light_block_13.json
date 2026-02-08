@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "light_block",
+  "ingredients": [
+    "minecraft:light",
+    "minecraft:light",
+    "minecraft:light",
+    "minecraft:light",
+    "minecraft:light",
+    "minecraft:light"
+  ],
+  "result": {
+    "id": "minecraft:light",
+    "count": 1,
+    "components": {
+      "minecraft:block_state": {
+        "level": "13"
+      }
+    }
+  }
+}
